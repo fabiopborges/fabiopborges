@@ -1,5 +1,3 @@
-# Fabio Borges
-
 ## Sobre Mim
 Arquiteto de Soluções, estudando e construindo sistemas com agentes de IA. Me interessam arquiteturas com decisões documentadas, controle de acesso e intervenção humana onde o risco pede.
 
